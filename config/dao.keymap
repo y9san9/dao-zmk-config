@@ -228,10 +228,20 @@
         default_layer {
             display-name = "MAIN";
             bindings = <
-  &none  &kp Q  &kp W  &kp E  &kp R  &none    &none  &kp U  &kp I      &kp O    &kp P     &none
-  &none  &kp A  &kp S  &kp D  &kp F  &none    &none  &kp J  &kp K      &kp L    &kp SEMI  &none
-  &none  &kp Z  &kp X  &kp C  &kp V  &none    &none  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &none
-                       &none  &none  &mo 2    &mo 3  &mo 4  &none
+  &none  &kp Q  &kp W  &kp E   &kp R  &none    &none  &kp U  &kp I      &kp O    &kp P     &none
+  &none  &kp A  &kp S  &kp D   &kp F  &none    &none  &kp J  &kp K      &kp L    &kp SEMI  &none
+  &none  &kp Z  &kp X  &kp C   &kp V  &none    &none  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &none
+                       &tog 1  &none  &mo 2    &mo 3  &mo 4  &tog 1
+            >;
+        };
+
+        main_reversed_layer {
+            display-name = "MAIN-reversed";
+            bindings = <
+  &none  &kp U  &kp I      &kp O    &kp P     &none    &none  &kp Q  &kp W  &kp E  &kp R  &none
+  &none  &kp J  &kp K      &kp L    &kp SEMI  &none    &none  &kp A  &kp S  &kp D  &kp F  &none
+  &none  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &none    &none  &kp Z  &kp X  &kp C  &kp V  &none
+                          &trans   &trans   &trans    &trans  &trans    &trans
             >;
         };
 
