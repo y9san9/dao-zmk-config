@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+rm -rf /tmp/firmware || true
+rm /tmp/firmware.zip || true
+
+mv ~/Downloads/firmware.zip /tmp/firmware.zip
+unzip /tmp/firmware.zip -d /tmp/firmware
